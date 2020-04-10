@@ -49,3 +49,21 @@ You will need to import the **sqlite3** module to use SQLite. Then, you need to 
 And just like that, you have retrieved the data from the database into a Pandas dataframe!
 
 A good practice is to save/commit your transactions using the **commit**() function even if you are only reading the data.
+
+You can read more about SQLite in Python from the official [documentation](https://docs.python.org/2/library/sqlite3.html).
+
+
+## Working with JSON Files in Python
+
+**JSON (JavaScript Object Notation)** files are lightweight and human-readable to store and exchange data. It is easy for machines to parse and generate these files and are based on the JavaScript programming language.
+
+JSON files store data within {} similar to how a dictionary stores it in Python. But their major benefit is that they are language-independent, meaning they can be used with any programming language – be it Python, C or even Java!
+
+Python provides a **json** module to read JSON files. You can read JSON files just like simple text files. However, the read function, in this case, is replaced by **json.load**() function that returns a JSON dictionary.
+
+Once you have done that, you can easily convert it into a Pandas dataframe using the **pandas.DataFrame**() function: see the code.
+
+
+
+
+
