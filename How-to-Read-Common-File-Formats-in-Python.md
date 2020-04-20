@@ -116,3 +116,14 @@ You will need the Python PIL ([Python Image Library](https://pillow.readthedocs.
 
 Simply call the open() function in the Image module of PIL and pass in the path to your image:
 <see code>
+
+## Read Multiple Files using Glob
+
+And now, what if you want to read multiple files in one go? That’s quite a common challenge in data science projects.
+
+Python’s **Glob** module lets you traverse through multiple files in the same location. Using **glob.glob()**, we can import all the files from our local folder that match a special pattern.
+
+These filename patterns can be made using different wildcards like  “*” (for matching multiple characters), “?” (for matching any single character), or ‘[0-9]’ (for matching any number). Let’s see **glob** in action below.
+
+When importing multiple .py files from the same directory as your Python script, we can use the “*” wildcard:
+<see code>
