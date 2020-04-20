@@ -81,8 +81,38 @@ Python provides a very handy module called requests to retrieve data from any we
 2. Sends the request to the server
 3. Receives the HTML response and stores in a response object
 
+The tree-like structure of the HTML content retrieved by our request is not very comprehensible. To improve this readability, Python has another wonderful library called BeautifulSoup.
+
+BeautifulSoup is a Python library for parsing the tree-like structure of HTML and extracting data from the HTML document.
+
+Find more about BeautifulSoup in this [here](https://www.analyticsvidhya.com/blog/2019/10/web-scraping-hands-on-introduction-python/?utm_source=blog&utm_medium=how-to-read-common-file-formats-python).
+
+Right, let’s see the wonder of BeautifulSoup.
+
+To make it work, we need to pass the text response from the request object to **BeautifulSoup()** which creates its own object – “soup” in this case. Calling **prettify()** on BeautifulSoup object parses the tree-like structure of the HTML document.
 
 
+### The webpage has a lot of **pictures** of the famous monuments in Odesa and other things related to Odesa. 
+
+Let’s try and store these in a local folder.
+
+We will need the Python urllib library to retrieve the URL of the images that we want to store. 
+It has a **urllib.request()** function that is used for opening and reading URLs. Calling the **urlretrieve()** 
+function on this object allows us to download objects denoted by the URL to a local file:
+`see code`
+
+The images are stored in the “img” tag in HTML. These can be found by calling find_all() on the soup object. After this, we can iterate over the image and get its source by calling the get() function on the image object. The rest is handled by our download function:
+
+`see code`
 
 
+## Reading Image Files using PIL
 
+The advent of Convolutional Neural Networks (CNN) has opened the flood gates to working in the computer vision domain and solving problems like object detection, object classification, generating new images and what not!
+
+But before you jump on to working with these problems, you need to know how to open your images in Python. Let’s see how we can do that by retrieving images from the webpage that we stored in our local folder.
+
+You will need the Python PIL ([Python Image Library](https://pillow.readthedocs.io/en/stable/)) for this job.
+
+Simply call the open() function in the Image module of PIL and pass in the path to your image:
+<see code>
