@@ -71,6 +71,17 @@ Pickle files are used to store the serialized form of Python objects. This means
 So, if you serialized the files before saving them, you need to de-serialize them before you use them in your Python programs. This is done using the **pickle.load**() function in the pickle module. But when you open the pickle file with Python’s **open**() function, you need to provide the ‘**rb**’ parameter to read the binary file.
 
 
+## Web Scraping using Python
+
+Web Scraping refers to extracting large amounts of data from the web. This is important for a data scientist who has to analyze large amounts of data.
+
+Python provides a very handy module called requests to retrieve data from any website. The requests.get() function takes in a URL as its parameter and returns the HTML response as its output. The way it works is summarized in the following steps:
+
+1. It packages the Get request to retrieve data from webpage
+2. Sends the request to the server
+3. Receives the HTML response and stores in a response object
+
+
 
 
 
